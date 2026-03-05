@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历 & 作品集 | 姓名</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">PORTFOLIO</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#experience">经历</a></li>
+                <li><a href="#portfolio">作品集</a></li>
+                <li><a href="#contact">联系我</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-image fade-in">
+                <img src="avatar.jpg" alt="我的照片"> </div>
+            <div class="hero-text fade-in">
+                <h1>张三 (Your Name)</h1>
+                <p class="subtitle">人工智能专业方向，致力于计算机视觉与深度学习研究</p>
+                <div class="hero-btns">
+                    <a href="#experience" class="btn btn-primary">查看我的经历</a>
+                    <a href="resume.pdf" class="btn btn-secondary" target="_blank">下载简历 PDF</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-grid">
+                <div class="about-info">
+                    <p>我是一名就读于[某某大学]的学生，对[领域]充满热情。在校期间获得过[荣誉]，GPA [3.9/4.0]，具备扎实的理论基础和实践经验。</p>
+                    <ul class="info-list">
+                        <li><strong>学校:</strong> 某某重点大学</li>
+                        <li><strong>专业:</strong> 计算机科学与技术</li>
+                        <li><strong>语言:</strong> 英语 (CET-6 600+) / 日语 (N2)</li>
+                    </ul>
+                </div>
+                <div class="skills">
+                    <div class="skill-item">
+                        <span>Python</span>
+                        <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>PyTorch / TensorFlow</span>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>学术写作</span>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">个人经历</h2>
+            <div class="exp-tabs">
+                <button class="tab-btn active" onclick="filterExp('research')">科研项目</button>
+                <button class="tab-btn" onclick="filterExp('intern')">实习经历</button>
+                <button class="tab-btn" onclick="filterExp('campus')">学生工作</button>
+            </div>
+            <div class="exp-grid">
+                <div class="exp-card research">
+                    <div class="exp-header">
+                        <h3>基于GAN的图像修复研究</h3>
+                        <span class="date">2023.09 - 2024.06</span>
+                    </div>
+                    <p class="org">国家重点实验室</p>
+                    <ul class="exp-dots">
+                        <li>负责模型架构设计，提升了30%的修复精度。</li>
+                        <li>在CVPR（示例）发表论文一篇（二作）。</li>
+                        <li>使用Python和PyTorch进行开发与实验验证。</li>
+                    </ul>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2 class="section-title">作品集</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="project1.jpg" alt="项目1">
+                    <div class="portfolio-overlay">
+                        <h4>智能无人机控制系统</h4>
+                        <p>嵌入式开发 / 竞赛作品</p>
+                        <button class="view-detail">详情</button>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <div class="contact-links">
+                <a href="mailto:yourname@email.com">Email</a>
+                <a href="https://github.com/yourname">GitHub</a>
+                <a href="#">LinkedIn</a>
+            </div>
+            <p class="copyright">© 2026 [您的姓名]. 保留所有权利。</p>
+            <button id="back-to-top">↑</button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
